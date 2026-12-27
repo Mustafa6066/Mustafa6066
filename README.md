@@ -27,6 +27,7 @@ I work at the intersection of applied AI, network infrastructure and software en
 | Project | What it demonstrates |
 | --- | --- |
 | **[Junos AI](https://github.com/Mustafa6066/Junos-AI)** | Intelligent network operations prototype with a Python backend, MCP tool integration, network visualization, knowledge retrieval and automated tests. |
+| **[Bilingual RAG Evaluation Lab](https://github.com/Mustafa6066/bilingual-rag-eval-lab)** | AI-assisted learning project: reproducible Arabic-English retrieval and extractive evidence evaluation, with synthetic data, regression tests, and measured recall versus abstention trade-offs. |
 | **[ThreatFeed Analyzer](https://github.com/Mustafa6066/threatfeed-analyzer)** | Threat intelligence briefing pipeline with PowerShell automation and a React dashboard. Explores deterministic, low-overhead data processing. |
 
 Each repository documents its architecture or usage. These are public examples of my engineering interests, separate from confidential employer and startup code.
